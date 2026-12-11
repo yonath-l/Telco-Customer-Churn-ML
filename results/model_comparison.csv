@@ -1,0 +1,7 @@
+Model,Setting,Train accuracy,Test accuracy,Precision,Recall,F1,ROC-AUC
+KNN,Baseline,0.837,0.752,0.536,0.497,0.516,0.764
+KNN,Tuned,0.804,0.776,0.579,0.578,0.578,0.826
+Logistic Regression,Baseline,0.806,0.806,0.658,0.561,0.606,0.842
+Logistic Regression,Tuned,0.752,0.737,0.503,0.783,0.613,0.842
+Random Forest,Baseline,0.998,0.789,0.629,0.503,0.559,0.821
+Random Forest,Tuned,0.839,0.762,0.536,0.767,0.631,0.841
